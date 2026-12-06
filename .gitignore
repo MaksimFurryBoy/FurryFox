@@ -1,0 +1,7 @@
+# build output
+*.zip
+*.exe.tmp
+
+# local
+Thumbs.db
+.DS_Store
